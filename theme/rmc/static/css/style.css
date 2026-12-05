@@ -178,8 +178,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .eye.alert .lens { opacity: .85; }
 .eye.blink .halo, .eye.blink .lens, .eye.blink #glint { opacity: .08; transition: opacity .05s; }
 .neon { transition: opacity .04s; }
-.neon.off { opacity: .08; }
-.neon.dim { opacity: .45; }
+.neon.off { opacity: .5; }
+.neon.dim { opacity: .72; }
 
 /* puntos sobre los objetos del banco */
 .hs {
