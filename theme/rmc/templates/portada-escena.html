@@ -5,15 +5,15 @@
    - En PC la escena queda centrada. En celular es más ancha que la pantalla y
      se recorre deslizando el dedo hacia los lados.
    - Rendimiento: la luz de la lámpara y el brillo del monitor ya vienen
-     pintados dentro de las imágenes (portada-*.webp y portada-dim-*.webp).
+     pintados dentro de la imagen (portada-*.webp), que va sin filtro oscuro.
+     La linterna (#lit) es solo un halo de luz encima que sigue al mouse.
      Solo son capas lo que se anima: ciudad, cursor, ventiladores, ojo y neón,
      cada una recortada a su tamaño real.
    - Los puntos (botones .hs) se definen en PUNTOS. x/y en % de la imagen.
    =========================================================================== #}
 {% set IMG = SITEURL ~ '/theme/images/portada/' %}
 {% set SIZES = 'max(100vw, 177.78svh)' %}
-{% set LIT = IMG ~ 'portada-1280.webp 1280w, ' ~ IMG ~ 'portada-1920.webp 1920w, ' ~ IMG ~ 'portada-2560.webp 2560w' %}
-{% set DIM = IMG ~ 'portada-dim-1280.webp 1280w, ' ~ IMG ~ 'portada-dim-1920.webp 1920w, ' ~ IMG ~ 'portada-dim-2560.webp 2560w' %}
+{% set LIT = IMG ~ 'portada-1280.webp 1280w, ' ~ IMG ~ 'portada-1920.webp 1920w, ' ~ IMG ~ 'portada-2560.webp 2560w, ' ~ IMG ~ 'portada-3840.webp 3840w' %}
 {% set PUNTOS = [
     {'x': 52.0,  'y': 41.8, 't': 'Bitácora',    'd': 'El camino hacia la ingeniería de CFD: proyectos, tropiezos y lo que voy aprendiendo.', 'href': '/bitacora/'},
     {'x': 79.5,  'y': 29.3, 't': 'Laboratorio', 'd': 'Simulaciones interactivas que puedes tocar mientras lees.', 'href': '/laboratorio/'},
@@ -24,8 +24,8 @@
 <section class="hero-full" id="vp" aria-label="Portada">
   <div class="scene" id="scene" role="img"
        aria-label="Ilustración: un ingeniero suelda una tarjeta electrónica en un banco de trabajo, junto a un robot bajo una lámpara.">
-    <img class="dim" src="{{ IMG }}portada-dim-1920.webp" srcset="{{ DIM }}" sizes="{{ SIZES }}" alt="" draggable="false" fetchpriority="high">
-    <img class="lit" id="lit" src="{{ IMG }}portada-1920.webp" srcset="{{ LIT }}" sizes="{{ SIZES }}" alt="" draggable="false">
+    <img class="base" src="{{ IMG }}portada-1920.webp" srcset="{{ LIT }}" sizes="{{ SIZES }}" alt="" draggable="false" fetchpriority="high">
+    <div class="lit" id="lit" aria-hidden="true"></div>
 <img class="screen" src="{{ IMG }}portada-monitor.webp" alt="" draggable="false" style="left:72.617%;top:22.778%;width:13.828%;height:13.472%;clip-path:polygon(0.24% 1.65%, 99.67% 0.46%, 94.25% 94.88%, 8.92% 99.48%)">
 <svg class="city glow" id="city" viewBox="343 245 450 292" preserveAspectRatio="none" style="left:17.150%;top:21.778%;width:22.500%;height:25.956%" aria-hidden="true">
       <defs><filter id="cg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>

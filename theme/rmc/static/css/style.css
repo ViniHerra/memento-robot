@@ -158,10 +158,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     transform: translate(-50%,-50%);
 }
 .scene img { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; -webkit-user-drag: none; }
-.scene .lit {
+.scene .lit {   /* linterna: halo cálido encima de la ilustración, sin oscurecerla */
     --x: 52%; --y: 43%;
-    -webkit-mask-image: radial-gradient(ellipse 20% 35.5% at var(--x) var(--y), #000 40%, transparent 100%);
-            mask-image: radial-gradient(ellipse 20% 35.5% at var(--x) var(--y), #000 40%, transparent 100%);
+    position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light;
+    background: radial-gradient(ellipse 20% 35.5% at var(--x) var(--y), rgba(255,236,205,.55) 0%, rgba(255,236,205,.22) 45%, transparent 100%);
 }
 .scene img.screen, .scene img.glowimg { inset: auto; }
 .scene img.glowimg { mix-blend-mode: screen; will-change: opacity; }
