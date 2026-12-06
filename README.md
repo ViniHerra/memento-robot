@@ -1,4 +1,4 @@
-# Robots May Cry
+# Memento Robot
 
 Blog construido con [Pelican](https://getpelican.com) (generador de sitios
 estáticos en Python) y un tema propio: paleta industrial, tipografía IBM
@@ -44,7 +44,7 @@ Aquí va el cuerpo en Markdown normal.
 > Citas con >
 ```
 
-- **Slug** define la URL final: `robotsmaycry.com/mi-titulo/`.
+- **Slug** define la URL final: `mementorobot.com/mi-titulo/`.
 - Para un **borrador** que no se publique aún, añade la línea `Status: draft`.
 
 ### Insertar imágenes o videos

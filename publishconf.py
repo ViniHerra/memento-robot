@@ -12,7 +12,7 @@ sys.path.append(os.curdir)
 from pelicanconf import *
 
 # >>> CAMBIA ESTO por tu dominio real cuando lo tengas conectado <<<
-SITEURL = "https://robotsmaycry.com"
+SITEURL = "https://mementorobot.com"
 
 RELATIVE_URLS = False
 DELETE_OUTPUT_DIRECTORY = True

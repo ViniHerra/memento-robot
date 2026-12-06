@@ -28,13 +28,13 @@ MENUITEMS = (
     ('Acerca', '/about/'),
 )
 
-# URLs limpias: robotsmaycry.com/mi-post/  en vez de  /mi-post.html
+# URLs limpias: mementorobot.com/mi-post/  en vez de  /mi-post.html
 ARTICLE_URL = '{slug}/'
 ARTICLE_SAVE_AS = '{slug}/index.html'
 PAGE_URL = '{slug}/'
 PAGE_SAVE_AS = '{slug}/index.html'
 
-# Posts y páginas en otro idioma (por ejemplo 'Lang: en'): robotsmaycry.com/en/mi-post/
+# Posts y páginas en otro idioma (por ejemplo 'Lang: en'): mementorobot.com/en/mi-post/
 ARTICLE_LANG_URL = '{lang}/{slug}/'
 ARTICLE_LANG_SAVE_AS = '{lang}/{slug}/index.html'
 PAGE_LANG_URL = '{lang}/{slug}/'
